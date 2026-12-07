@@ -1,6 +1,34 @@
 {
   "projects": [
     {
+      "title": "4227- Dubai South - South Bay Residences",
+      "qaqc": "ABHILASH",
+      "assignee": "Jovanie Apa",
+      "team": "Jovanie, Adthiyan, Vishnu, Abhilash, Mohit Das, Rammeshkhan, Gnayaprakash",
+      "status": "In-progress",
+      "priority": "High",
+      "description": "DIRECT DD SUBMISSION ON DEC 8TH ",
+      "group": "TEAM 3",
+      "stage": "DD",
+      "startDate": "2026-11-27",
+      "endDate": "2026-12-08",
+      "milestones": [],
+      "invoiceable": "Yes",
+      "resourcePeople": "",
+      "resourceDays": "",
+      "bimDate": "",
+      "people": [
+        "jovanie",
+        "adthiyan",
+        "vishnu",
+        "abhilash",
+        "mohit das",
+        "rammeshkhan",
+        "gnayaprakash"
+      ],
+      "peopleCount": 7
+    },
+    {
       "title": "3556- Residential Towers on Plot No. 3460725 at Business Bay, Dubai, U.A.E",
       "qaqc": "ABHILASH",
       "assignee": "Jovanie Apa",
@@ -11,7 +39,7 @@
       "group": "TEAM 3",
       "stage": "DD",
       "startDate": "2026-11-18",
-      "endDate": "2026-12-18",
+      "endDate": "2026-12-24",
       "milestones": [],
       "invoiceable": "Yes",
       "resourcePeople": "",
@@ -63,7 +91,7 @@
       "group": "TEAM 5",
       "stage": "SD",
       "startDate": "2026-11-23",
-      "endDate": "2026-11-27",
+      "endDate": "2026-12-25",
       "milestones": [],
       "invoiceable": "Yes",
       "resourcePeople": "",
@@ -81,16 +109,16 @@
     },
     {
       "title": "4355- Emaar Plot GC13",
-      "qaqc": "AJAY",
+      "qaqc": "ABILASH",
       "assignee": "Mohamed asif",
       "team": "Asif, Ananthu, Rahul, Akhila, Mohit Valapil, Jegan",
-      "status": "To do",
+      "status": "In-progress",
       "priority": "Medium",
       "description": "",
       "group": "TEAM 4",
       "stage": "SD",
       "startDate": "2026-11-23",
-      "endDate": "2026-11-27",
+      "endDate": "2026-12-25",
       "milestones": [],
       "invoiceable": "Yes",
       "resourcePeople": "",
@@ -117,7 +145,7 @@
       "group": "TEAM 3",
       "stage": "SD",
       "startDate": "2026-11-23",
-      "endDate": "2026-11-27",
+      "endDate": "2026-12-25",
       "milestones": [],
       "invoiceable": "Yes",
       "resourcePeople": "",
@@ -243,7 +271,7 @@
       "qaqc": "ABILASH",
       "assignee": "Akshaya Jayakrishnan",
       "team": "Akshaya, Athira, Shasti, Sreelakshmi, Arya, Bareera",
-      "status": "In-progress",
+      "status": "Done",
       "priority": "High",
       "description": "SD SUBMISSION ON SEPT 29TH 100% DD ON NOV 26th ",
       "group": "TEAM1",
@@ -276,7 +304,7 @@
       "group": "TEAM 4",
       "stage": "REVISED SD",
       "startDate": "2026-07-16",
-      "endDate": "2026-11-27",
+      "endDate": "2026-12-21",
       "milestones": [],
       "invoiceable": "Yes",
       "resourcePeople": "",
@@ -360,7 +388,7 @@
       "group": "TEAM 6",
       "stage": "SD",
       "startDate": "2026-07-09",
-      "endDate": "2026-12-04",
+      "endDate": "2026-12-15",
       "milestones": [],
       "people": [
         "safas",
@@ -458,7 +486,7 @@
       "group": "TEAM 6",
       "stage": "DD",
       "startDate": "2026-04-27",
-      "endDate": "2026-12-04",
+      "endDate": "2026-12-18",
       "milestones": [],
       "people": [
         "shasti",
@@ -527,11 +555,11 @@
       "team": "Jesto, Amna, Jibin, Mohan, Narsha",
       "status": "In-progress",
       "priority": "Medium",
-      "description": "EXCEPTED SD SUBMISSION ON 30TH JUNE,DD SUBMISSION ON DEC 18TH MAY COME",
+      "description": "EXCEPTED SD SUBMISSION ON 30TH JUNE,50% DD SUBMISSION ON DEC 20TH ",
       "group": "TEAM 5",
-      "stage": "DD",
+      "stage": "50% DD",
       "startDate": "2026-05-08",
-      "endDate": "2026-12-18",
+      "endDate": "2026-12-20",
       "milestones": [],
       "people": [
         "jesto",
@@ -1602,7 +1630,7 @@
         "jibin"
       ],
       "peopleCount": 6,
-      "status": "In-progress",
+      "status": "Done",
       "priority": "Medium",
       "description": "SD SUBMISSION IS ON MAY MID, MODEL SUBMISSION IS GOING ON JUN 9TH , 50 % DD AUG 14TH,100%DD SUBMISSION ON SEPT 8TH, revised DD on Nov 27th ",
       "group": "TEAM 5",
@@ -1742,7 +1770,7 @@
       "group": "TEAM 3",
       "stage": "TENDER ADDENDUM",
       "startDate": "2025-01-09",
-      "endDate": "2026-12-04",
+      "endDate": "2026-12-18",
       "milestones": [
         "2025-01-09"
       ],
@@ -2307,7 +2335,7 @@
         "jegan"
       ],
       "peopleCount": 7,
-      "status": "In-progress",
+      "status": "Done",
       "priority": "Medium",
       "description": "100% DD DIRECT ON APTIL 7TH MODEL COORDINATION IS GOING ON APRIL 24TH,REVISED SHEETS ON MAY 15TH,TENDER SUBMISSION ON 17TH JULY,IFC MAY COME ON NOV 27H",
       "group": "TEAM 4",
@@ -2340,7 +2368,7 @@
       "group": "TEAM 4",
       "stage": "DD",
       "startDate": "2025-04-08",
-      "endDate": "2026-11-27",
+      "endDate": "2026-12-11",
       "milestones": [
         "2025-04-30"
       ],
@@ -2505,7 +2533,7 @@
       "group": "TEAM 6",
       "stage": "IFC",
       "startDate": "2024-12-10",
-      "endDate": "2026-12-18",
+      "endDate": "2027-01-08",
       "milestones": [
         "2024-12-10"
       ],
@@ -2734,7 +2762,7 @@
       "qaqc": "ABHILASH",
       "assignee": "Mohamed asif",
       "team": "Asif, Ananthu, Rahul, Akhila, Mohit Valapil, Jegan",
-      "status": "In-progress",
+      "status": "To do",
       "priority": "Low",
       "description": "sd may come tbc",
       "group": "TEAM 4",
@@ -5885,5 +5913,5 @@
       "id": "lv-1781173664540-k52w"
     }
   ],
-  "exportedAt": "2026-11-24T13:31:17.959Z"
+  "exportedAt": "2026-12-01T14:24:43.725Z"
 }
